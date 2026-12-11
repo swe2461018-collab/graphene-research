@@ -1,0 +1,13 @@
+{
+  "prepared": "2026-11-28",
+  "QE-SSP": {
+    "url": "https://github.com/nguyen-group/QE-SSP",
+    "commit": "7b4af1948e9dde3a77e168d43c22fd5251361bc8"
+  },
+  "chemistry-skills": {
+    "url": "https://github.com/jinzhezenggroup/computational-chemistry-agent-skills",
+    "commit": "8ab83a96292bb4d13ba7e4a2b015015f0332e8cc"
+  },
+  "scientificRunsExecuted": false,
+  "upstreamReferenceOutputsAreStudentResults": false
+}

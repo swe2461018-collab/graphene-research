@@ -1,0 +1,25 @@
+# QE outputs and scratch
+runs/**/tmp/
+*.save/
+*.wfc*
+*.mix*
+# Large raw outputs may be archived separately; preserve references and hashes
+.DS_Store
+.env
+*.key
+
+# Lab 0: local dependencies, credentials and upstream reference data
+references/
+.venv/
+__pycache__/
+*.pyc
+.env.*
+!.env.example
+*.pem
+*.token
+auth-profiles.json
+openclaw.json
+runs/**/reference/
+*.out
+*.dos
+*.bands.gnu

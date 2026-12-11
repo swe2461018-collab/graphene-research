@@ -1,0 +1,17 @@
+{
+  "status": "copied textbook inputs; not execution-approved",
+  "sha256": {
+    "runs/graphene/bands/bands.in": "02b0e088a6d633dc1edacd5b06280a6aa300f5daebd8a8ecdf99bb3fe146c55e",
+    "runs/graphene/bands/nscf.in": "289bdea639619fb4b72867e097e9523b105a32422e042451536f0b3d20b68aea",
+    "runs/graphene/bands/scf.in": "9699bcbc3eedba721ee0e106895119672769ee12b4f5cb7c506da901c2f1a97b",
+    "runs/graphene/edos/dos.in": "dabb0020f5b9328e48e511911b4f9b44cead8d72fcab368f8427c9168122765b",
+    "runs/graphene/edos/nscf.in": "86693c9d71609094488d3a0efb153c843d0ad7a4848d5938e44f279957e7279d",
+    "runs/graphene/edos/scf.in": "9699bcbc3eedba721ee0e106895119672769ee12b4f5cb7c506da901c2f1a97b",
+    "runs/graphene/pseudo/C.pbe-hgh.UPF": "b8b856e632cc27aaf22ccbb9bd293b3185c0444236e950f9eeed21a33c922a31",
+    "runs/graphene/pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF": "f0880c11f0bf6b27568bdadffeba68107adb0c7eb0871c411cdad846d3f91299",
+    "runs/graphene/pseudo/C.pbe-n-rrkjus_psl.0.1.UPF": "5ffbd092e06b9de3b1d916a2019f0685d746c88f639ab85b484089a4fff8b427",
+    "runs/graphene/pseudo/C.pz-hgh.UPF": "ed4e55f52d86573c4d561fd4e477adbd810c4dae97cc477b7ccd7c0b30285874",
+    "runs/graphene/pseudo/C.pz-n-kjpaw_psl.0.1.UPF": "a9a71a30bc122337a3b73f3a50c25411b446a5d1a529b564ff64930937f871ed",
+    "runs/graphene/pseudo/C.pz-n-rrkjus_psl.0.1.UPF": "7c4c9003be7f2197d1caa69fc2661460332654be9c329f7b21dc5a29ada7c4a6"
+  }
+}
