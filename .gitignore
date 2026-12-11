@@ -26,3 +26,9 @@ runs/**/reference/
 
 runs/
 references/
+
+!runs/superconductivity/
+!runs/superconductivity/bulk-lic6/
+!runs/superconductivity/bulk-lic6/*.in
+!runs/superconductivity/mono-lic6/
+!runs/superconductivity/mono-lic6/*.in
