@@ -23,3 +23,6 @@ runs/**/reference/
 *.out
 *.dos
 *.bands.gnu
+
+runs/
+references/
